@@ -1,1 +1,6 @@
-**/.DS_Store
+
+target/
+dbt_packages/
+logs/
+.env
+dbt_internal_packages/
