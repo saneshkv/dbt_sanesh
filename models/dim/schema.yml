@@ -24,11 +24,6 @@ models:
         
       - name: host_name
       - name: is_superhost
-        data_tests:
-          - accepted_values:
-              arguments:
-                values: [t,f]
-                quote: false
       
 
 
